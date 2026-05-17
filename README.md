@@ -1,3 +1,7 @@
+AI & Agent Cost Management, Usage Metering, Billing , Budgeting, Cost Optimization, Operationa Excellence
+
+
+
 # LLM Cost Intelligence
 
 An AI cost-aware intelligence SDK for predicting, tracking, and controlling LLM usage costs.
